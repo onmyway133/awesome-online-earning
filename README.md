@@ -37,6 +37,7 @@ Web services
 It couldn't be more simple.
 - [Siteground](https://www.siteground.com/affiliates) 21+ Sales /mo Custom Commissions
 - [LaunchSpy](https://partners.launchspy.io/register) 40% recurring commission for as long as the customer stays subscribed, on a Meta ad, funnel and tool intelligence SaaS for course creators, coaches and agencies. Personal promo code plus a 60-day referral link.
+- [Marquorum Affiliate Program](https://marquorum.com/opportunity) Earn 25% to 35% recurring commission on eligible Revenue Scout subscriptions you refer, with a 30-day attribution window.
 
 Travel
 
