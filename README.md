@@ -221,6 +221,7 @@ Video
 - [Cashcrate](https://www.cashcrate.com/reviews/paid-surveys/) Get paid for your opinion with a list of rated and vetted paid survey providers
 - [Survey police](https://www.surveypolice.com) list of survey websites
 - [Toluna](https://toluna.com) Share your opinion by answering our surveys, inspire change in real time
+- [CinchDollars](https://www.cinchdollars.com/paid-surveys) Paid online surveys with straightforward USD cashouts (PayPal & gift cards) plus free zero-login hourly ROI and payout fee calculators
 
 ## Tech help
 
