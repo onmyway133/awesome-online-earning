@@ -161,6 +161,7 @@ Casual
 
 ## Remote
 
+- [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) Free Vietnam & hybrid healthcare/HealthTech job board (62 remote/hybrid roles across 3,473 listings, no signup to browse).
 - [Jaabz](https://jaabz.com/) Tech jobs with visa sponsorship, relocation, and remote filters.
 - [OkJob](https://okjob.io/remote-4-day-work-week/) Job board for remote 4 day week jobs. 
 - [Remote OK](https://remoteok.io/) Get a remote job you can do everywhere
