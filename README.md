@@ -39,6 +39,7 @@ It couldn't be more simple.
 - [Asin](https://www.asin.dev/affiliates) 30% recurring commission for 12 months on an Amazon price tracker with price history and alerts on drops, target prices and restocks. 60-day cookie, monthly payouts from $50 by bank transfer, PayPal or Wise.
 - [LaunchSpy](https://partners.launchspy.io/register) 40% recurring commission for as long as the customer stays subscribed, on a Meta ad, funnel and tool intelligence SaaS for course creators, coaches and agencies. Personal promo code plus a 60-day referral link.
 - [Waltrack](https://www.waltrack.dev/affiliates) 30% recurring commission for 12 months on a Walmart price tracker with price history and alerts on drops, target prices and restocks. 60-day cookie, monthly payouts from $50 by bank transfer, PayPal or Wise.
+- [Genaya](https://affiliate.genaya.com/) 15% recurring commission, rising to 25%, for 12 months on every customer you refer to an AI platform that runs service businesses; 60-day cookie, monthly payouts
 
 Travel
 
