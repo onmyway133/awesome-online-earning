@@ -41,6 +41,7 @@ It couldn't be more simple.
 - [Waltrack](https://www.waltrack.dev/affiliates) 30% recurring commission for 12 months on a Walmart price tracker with price history and alerts on drops, target prices and restocks. 60-day cookie, monthly payouts from $50 by bank transfer, PayPal or Wise.
 - [Genaya](https://affiliate.genaya.com/) 15% recurring commission, rising to 25%, for 12 months on every customer you refer to an AI platform that runs service businesses; 60-day cookie, monthly payouts
 - [Marquorum Affiliate Program](https://marquorum.com/opportunity) Earn 25% to 35% recurring commission on eligible Revenue Scout subscriptions you refer, with a 30-day attribution window.
+- [Bitpont](https://www.bitpont.com/referrals/) Sign in with a Solana wallet to invite traders. Referrers earn 20% of qualifying fees Bitpont receives after a wallet accepts the invitation. Payouts in the original token are reviewed manually.
 
 Travel
 
