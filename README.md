@@ -41,6 +41,7 @@ It couldn't be more simple.
 - [Waltrack](https://www.waltrack.dev/affiliates) 30% recurring commission for 12 months on a Walmart price tracker with price history and alerts on drops, target prices and restocks. 60-day cookie, monthly payouts from $50 by bank transfer, PayPal or Wise.
 - [Genaya](https://affiliate.genaya.com/) 15% recurring commission, rising to 25%, for 12 months on every customer you refer to an AI platform that runs service businesses; 60-day cookie, monthly payouts
 - [Marquorum Affiliate Program](https://marquorum.com/opportunity) Earn 25% to 35% recurring commission on eligible Revenue Scout subscriptions you refer, with a 30-day attribution window.
+- [Sidechair](https://sidechair.trading/partners) 30% recurring commission for as long as the customer stays subscribed, on trading charts with an AI coach. 90-day cookie, monthly PayPal or Wise payouts, no minimum.
 
 Travel
 
